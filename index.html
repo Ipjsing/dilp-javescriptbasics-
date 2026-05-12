@@ -54,6 +54,65 @@
        //template literals
        let message_2 = `There are ${count} items in your basket`;
          console.log(message_2);
+
+         let student = {
+            firstname: "John",
+            lastname: "Doe",
+            class: "10th Grade"
+         };
+         console.log(student);
+
+                  //ACCESSION OBJECT PROPERTIES
+                  //Dot notation
+         console.log(student.firstname);
+
+         //Bracket notation
+         console.log(student["class"]);
+
+         //OBJECT OPERATIONS
+         const person ={
+         name: "micah",
+         hobby: "Food"
+         }
+
+         //modify object property
+            person.hobby = "dancing";
+            console.log(person);
+
+            //add properties
+            person.age = 10;
+            person.original= "Ghanian";
+            console.log(person);
+
+            //delete object properties
+            delete person.name;
+            console.log(person);
+
+            //object methods
+            const worker = {
+                name: "Eugene",
+                age: "30",
+                
+                //using function as avalue
+                greet: function() {
+                    alert("hello Eugene");
+                }
+            };
+
+            //call object method
+            worker.greet();
+
+            //Nested object
+            const students = {
+                emmanuel: {
+                    age: 20,
+                    hobby: "sleeping"
+                }, 
+                class: "JSS 11"
+            }
+            console.log(students);
+            students.emmanuel.age
+            students['emmanuel']['age']
     </script>
 </body>
 </html>

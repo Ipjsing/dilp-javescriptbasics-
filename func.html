@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=screen-width, initial-scale=1.0">
+    <title>JavaScript Functions</title>
+</head>
+<body>
+    <script>
+        function greetings() {
+            console.log("Hello, World!");
+        }
+        greetings();
+
+        function messageUser(name) {
+            console.log("Hello," + name);
+        }
+
+        messageUser("Emma");
+
+        function add(a, b) {
+            result = a + b;
+            console.log(result);
+        }
+        add(12, 50);
+
+        function multiply(h, j) {
+            return h * j;
+        }
+
+       let mulResult = multiply(4, 8);
+        console.log(mulResult);
+
+        const greetMe = function() {
+            console.log("Hello function expression");
+        };
+        greetMe();
+
+       //Arrow function
+       const Users = (name = "James") => {
+        console.log(`Hello, Arrow function ${name}!`);
+       };
+       Users("Emma");
+
+       const sub = (a, b) => a - b;
+       console.log(sub(2,7));
+
+       function myScope() {
+        let message = "I am inside the function";
+        console.log(message);
+       };
+       myScope();
+
+       let appName = "Xender";
+
+         function showAppName() {
+          console.log(appName);
+         }
+         showAppName();
+
+         setTimeout(function() {
+            console.log("This message is shown after 2 seconds");
+            }, 2000);
+
+            function processUser(name, callback) {
+                console.log("Processing user: " + name);
+                callback();
+            }
+
+            function saydone() {
+                console.log("Done processing user.");
+            }
+
+            processUser("Emma", saydone);
+
+    </script>
+</body>
+</html>
